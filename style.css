@@ -1,0 +1,67 @@
+:root {
+    --bg-start: #fff1eb;
+    --bg-end: #ace0f9;
+    --card-glass: rgba(255, 255, 255, 0.6);
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', 'PingFang TC', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 2s ease; /* 背景平滑轉換 */
+    background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-end) 100%);
+    overflow: hidden;
+}
+
+/* 名字輸入框樣式 */
+#userName {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #f9844a;
+    text-align: center;
+    font-size: 1rem;
+    padding: 5px;
+    margin-bottom: 20px;
+    outline: none;
+    color: #5d4037;
+}
+
+.card {
+    background: var(--card-glass);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 40px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+    border: 1px solid rgba(255,255,255,0.4);
+    text-align: center;
+    animation: fadeIn 1.5s ease-out;
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.primary-btn { background: #f9844a; color: white; }
+.secondary-btn { background: rgba(255,255,255,0.8); color: #5d4037; }
+
+button:hover { transform: scale(1.05); }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

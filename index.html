@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Warm Hello</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-glow"></div>
+
+    <div class="container">
+        <header class="top-bar">
+            <div id="weather-info">取得天氣中...</div>
+            <select id="langSelect">
+                <option value="zh">繁體中文</option>
+                <option value="en">English</option>
+                <option value="jp">日本語</option>
+            </select>
+        </header>
+
+        <main class="card">
+            <div id="timeIcon" class="icon">☀️</div>
+            
+            <section class="user-section">
+                <input type="text" id="userName" placeholder="如何稱呼您？" />
+            </section>
+
+            <h1 id="greeting">載入中...</h1>
+            <p id="message">Hello World</p>
+            
+            <div class="btn-group">
+                <button id="magicBtn" class="primary-btn">獲取暖心話</button>
+                <button id="voiceBtn" class="secondary-btn">🔊 聽聽聲音</button>
+            </div>
+        </main>
+
+        <p id="footerQuote" class="quote-text"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
